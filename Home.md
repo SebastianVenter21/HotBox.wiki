@@ -44,7 +44,6 @@ The enclosure controller provides:
 
 ## Pages
 - Installation (OctoPi Setup)
-- Hardware Wiring
 - Flashing ESP32 Firmware
 - Daemon Setup
 - OctoPrint Plugin Setup
