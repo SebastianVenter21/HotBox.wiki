@@ -1,4 +1,3 @@
-<html><head></head><body><h1>Troubleshooting</h1>
 <p>This page covers the most common issues across all three layers of the HotBox system. Work through the <strong>Quick Diagnosis</strong> section first to identify which layer the problem is in, then jump to the relevant section.</p>
 <hr>
 <h2>Quick Diagnosis</h2>
