@@ -1,4 +1,3 @@
-<html><head></head><body><h1>Pi Daemon Setup</h1>
 <p>The Pi daemon (<code>enclosure_daemon.py</code>) is a Flask HTTP server that runs permanently in the background on the Raspberry Pi. It owns the USB serial connection to the ESP32 exclusively, and exposes a local HTTP API on port 8070 that the <a href="https://claude.ai/chat/OctoPrint-Plugin-Setup">OctoPrint plugin</a> talks to.</p>
 <blockquote>
 <p><strong>Prerequisites</strong></p>
