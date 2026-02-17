@@ -1,5 +1,3 @@
-# Welcome to the HotBox wiki!
-
 # Pages
 - [Installation (OctoPi Setup)](https://github.com/SebastianVenter21/HotBox/wiki/Installation-(OctoPi-Setup))
 - [Flashing ESP32 Firmware](https://github.com/SebastianVenter21/HotBox/wiki/Flashing-ESP32-Firmware)
