@@ -1,5 +1,13 @@
 # Welcome to the HotBox wiki!
 
+# Pages
+- [Installation (OctoPi Setup)](https://github.com/SebastianVenter21/HotBox/wiki/Installation-(OctoPi-Setup))
+- [Flashing ESP32 Firmware](https://github.com/SebastianVenter21/HotBox/wiki/Flashing-ESP32-Firmware)
+- [Daemon Setup](https://github.com/SebastianVenter21/HotBox/wiki/Daemon-Setup)
+- [OctoPrint Plugin Setup](https://github.com/SebastianVenter21/HotBox/wiki/OctoPrint-Plugin-Setup)
+- [STL Enclosure Assembly]()
+- [Troubleshooting]()
+
 ## Project Overview - Enclosure Temperature Controller
 
 This project implements an embedded **PID-based temperature control system** for a heated **3D printer enclosure**, developed for applications within **EMSS Antennas**.
@@ -42,7 +50,7 @@ The enclosure controller provides:
 - Safety shutdown limits for over-temperature conditions  
 - Full remote operation through the OctoPrint web interface  
 
-## Pages
+# Pages
 - Installation (OctoPi Setup)
 - Flashing ESP32 Firmware
 - Daemon Setup
