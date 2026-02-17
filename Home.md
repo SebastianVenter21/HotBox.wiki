@@ -5,7 +5,6 @@
 - [Flashing ESP32 Firmware](https://github.com/SebastianVenter21/HotBox/wiki/Flashing-ESP32-Firmware)
 - [Daemon Setup](https://github.com/SebastianVenter21/HotBox/wiki/Daemon-Setup)
 - [OctoPrint Plugin Setup](https://github.com/SebastianVenter21/HotBox/wiki/OctoPrint-Plugin-Setup)
-- [STL Enclosure Assembly]()
 - [Troubleshooting]()
 
 ## Project Overview - Enclosure Temperature Controller
