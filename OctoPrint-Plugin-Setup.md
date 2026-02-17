@@ -1,5 +1,3 @@
-# OctoPrint Plugin Setup
-
 The OctoPrint plugin adds an **Enclosure Control** panel to the OctoPrint sidebar. It proxies commands from the browser through OctoPrint to the [Pi daemon](Pi-Daemon-Setup), which forwards them to the ESP32 over USB serial.
 
 > **Prerequisites**
