@@ -1,9 +1,9 @@
 # Pages
 - [Installation (OctoPi Setup)](https://github.com/SebastianVenter21/HotBox/wiki/Installation-(OctoPi-Setup))
-- [Flashing ESP32 Firmware](https://github.com/SebastianVenter21/HotBox/wiki/Flashing-ESP32-Firmware)
+- [Flashing ESP32 Firmware](https://github.com/SebastianVenter21/HotBox/wiki/Flashing-the-ESP32-Firmware)
 - [Daemon Setup](https://github.com/SebastianVenter21/HotBox/wiki/Daemon-Setup)
 - [OctoPrint Plugin Setup](https://github.com/SebastianVenter21/HotBox/wiki/OctoPrint-Plugin-Setup)
-- [Troubleshooting]()
+- [Troubleshooting](https://github.com/SebastianVenter21/HotBox/wiki/Troubleshooting)
 
 ## Project Overview - Enclosure Temperature Controller
 
